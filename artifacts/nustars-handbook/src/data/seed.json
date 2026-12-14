@@ -1,0 +1,2894 @@
+{
+  "meta": {
+    "name": "Launchpad seed data",
+    "copiedFrom": "NUSTARS team Google Drive (read-only)",
+    "copiedOn": "2026-10-29 to 2026-10-30",
+    "reviewedByTeam": false,
+    "rules": [
+      "Every value has a source and evidence copied word for word, or is marked notInDocs / notSetYet.",
+      "evidence.type \"quote\" and \"table\" are verbatim; \"values\" lists numbers from a doc that was read but not quoted verbatim.",
+      "Never fill a gap by inference."
+    ],
+    "evidenceTypes": {
+      "quote": "verbatim sentence(s); \" … \" joins non-adjacent sentences from the same source",
+      "table": "verbatim table header and row(s)",
+      "values": "numbers as listed in the source, not a verbatim sentence"
+    }
+  },
+  "seasons": [
+    {
+      "id": "2023-24",
+      "label": "2023–24",
+      "competition": "Student Launch",
+      "project": null
+    },
+    {
+      "id": "2024-25",
+      "label": "2024–25",
+      "competition": "Student Launch",
+      "project": null
+    },
+    {
+      "id": "2025-26",
+      "label": "2025–26",
+      "competition": "IREC",
+      "project": "Project ATLAS"
+    },
+    {
+      "id": "2026-27",
+      "label": "2026–27",
+      "competition": "In design",
+      "project": null
+    }
+  ],
+  "groups": [
+    {
+      "id": "lv",
+      "name": "Launch vehicle",
+      "note": "From the 2026-27 Design folders; confirm with NUSTARS"
+    },
+    {
+      "id": "pm",
+      "name": "Payload mechanical",
+      "note": "From the 2026-27 Design folders; confirm with NUSTARS"
+    },
+    {
+      "id": "pe",
+      "name": "Payload electrical",
+      "note": "From the 2026-27 Design folders; confirm with NUSTARS"
+    },
+    {
+      "id": "sf",
+      "name": "Safety",
+      "note": "From the 2026-27 Design folders; confirm with NUSTARS"
+    }
+  ],
+  "sources": {
+    "sl24cdr": {
+      "title": "Student Launch CDR report",
+      "season": "2023-24",
+      "kind": "PDF",
+      "url": "https://drive.google.com/file/d/1Pf3SSHQYwSOQAKD84roL87Qpr11EdqC5/view",
+      "coversSeveralSeasons": false
+    },
+    "sl25cdr": {
+      "title": "Student Launch CDR report",
+      "season": "2024-25",
+      "kind": "PDF",
+      "url": "https://drive.google.com/file/d/1Is3TGEChjLwQFNEfohbS2fqxJENFjd38/view",
+      "coversSeveralSeasons": false
+    },
+    "fincan": {
+      "title": "Fin Can/Clamps Documentation",
+      "season": "2024-25",
+      "kind": "Doc",
+      "url": "https://docs.google.com/document/d/1kdyopUerNdVtttw05DXJUviBRy9-AgJMkauz-ziqMoQ/edit",
+      "coversSeveralSeasons": false
+    },
+    "ft1_2425": {
+      "title": "FT1 VDF Observations",
+      "season": "2024-25",
+      "kind": "Doc",
+      "url": "https://docs.google.com/document/d/1d4_e2NysTSUTO5smbkZiV7nw9G2WGe-l0HAIDVlCybI/edit",
+      "coversSeveralSeasons": false
+    },
+    "irec26": {
+      "title": "IREC Project Technical Report",
+      "season": "2025-26",
+      "kind": "PDF",
+      "url": "https://drive.google.com/file/d/1sFk3BSk6VUaPtvWIoG2EZyEnwLzgBevZ/view",
+      "coversSeveralSeasons": false
+    },
+    "abstract": {
+      "title": "Fin can extended abstract (podium)",
+      "season": "2025-26",
+      "kind": "PDF",
+      "url": "https://drive.google.com/file/d/19rAYE-YWErBUF5e6zckeBXCqfZYx_7g_/view",
+      "coversSeveralSeasons": false
+    },
+    "flutter": {
+      "title": "Fin Flutter Calculations",
+      "season": "2025-26",
+      "kind": "Sheet",
+      "url": "https://docs.google.com/spreadsheets/d/1Yy1WirbbLwLgKiYfvGCIzkCwSjV573OU43eOpPpBbIg/edit",
+      "coversSeveralSeasons": false
+    },
+    "finsdr1": {
+      "title": "Fins Design Review 1",
+      "season": "2026-27",
+      "kind": "Slides",
+      "url": "https://docs.google.com/presentation/d/1byV7NRE8exVIoA_RJ0mVJqWMljddBJC725MCeEbWCE4/edit",
+      "coversSeveralSeasons": false
+    },
+    "recdr1": {
+      "title": "Recovery Design Review 1",
+      "season": "2026-27",
+      "kind": "Slides",
+      "url": "https://docs.google.com/presentation/d/1stOpls0aixoaLZiAgbIl64m3Z3G3y64VwVCiaaDKogw/edit",
+      "coversSeveralSeasons": false
+    },
+    "tome": {
+      "title": "Tome of Knowledge",
+      "season": null,
+      "kind": "Doc",
+      "url": "https://docs.google.com/document/d/1e2WIavxz0Zz-jAsRHdBkyeTIEOeHDKpk9-xdMiya5_w/edit",
+      "coversSeveralSeasons": true
+    }
+  },
+  "components": [
+    {
+      "id": "airframe",
+      "name": "Airframe",
+      "group": "lv",
+      "aliases": [
+        "airframes",
+        "body tube",
+        "coupler"
+      ],
+      "note": null,
+      "status": "notStarted",
+      "driveDocs": [
+        {
+          "title": "Airframes Design Review 1",
+          "season": "2025-26",
+          "driveId": "1WfDVbhdyS0KEq9xbPMlJ2eDKdlfd3Z4xzI1JEZoo_lM",
+          "url": "https://drive.google.com/open?id=1WfDVbhdyS0KEq9xbPMlJ2eDKdlfd3Z4xzI1JEZoo_lM"
+        },
+        {
+          "title": "Airframes Design Review 2",
+          "season": "2025-26",
+          "driveId": "16QYLlw5iigCYuOjEfQsxaYnvnd8_LGDdYPqbFV0-ySs",
+          "url": "https://drive.google.com/open?id=16QYLlw5iigCYuOjEfQsxaYnvnd8_LGDdYPqbFV0-ySs"
+        },
+        {
+          "title": "Airframes Design Review 1",
+          "season": "2026-27",
+          "driveId": "1F54J_Ku_S3GVThPWNJSueIiUxdsapnXrUZ8ILr5Yaig",
+          "url": "https://drive.google.com/open?id=1F54J_Ku_S3GVThPWNJSueIiUxdsapnXrUZ8ILr5Yaig"
+        }
+      ],
+      "seasonReportsCoverIt": true
+    },
+    {
+      "id": "nose-cone",
+      "name": "Nose cone",
+      "group": "lv",
+      "aliases": [
+        "nosecone",
+        "nose"
+      ],
+      "note": null,
+      "status": "notStarted",
+      "driveDocs": [
+        {
+          "title": "Nose Cone Design Review 1",
+          "season": "2026-27",
+          "driveId": "144972f42KQ4EHRZFdUs-xnKujtgeUNUZyYL1OkKf6qQ",
+          "url": "https://drive.google.com/open?id=144972f42KQ4EHRZFdUs-xnKujtgeUNUZyYL1OkKf6qQ"
+        }
+      ],
+      "seasonReportsCoverIt": true
+    },
+    {
+      "id": "fins",
+      "name": "Fins",
+      "group": "lv",
+      "aliases": [
+        "fin",
+        "fin can",
+        "fin clamps",
+        "flutter"
+      ],
+      "note": null,
+      "status": "draft",
+      "rows": [
+        {
+          "id": "count",
+          "section": "Geometry",
+          "label": "Number of fins",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "4",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 9, §3.2"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The design consists of four G10 Fiberglass trapezoidal fins with a 12” root chord and a 4.7” span."
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "4",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 15, §3.1.3.4"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Each of the 4 fins will be made of G10 Wildman fiberglass."
+              },
+              "note": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "4",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 30, Appendix A"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Parameter",
+                  "Value"
+                ],
+                "rows": [
+                  [
+                    "Number of fins",
+                    "4"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "notSetYet",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "shape",
+          "section": "Geometry",
+          "label": "Planform",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "Trapezoidal",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 9, §3.2"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The design consists of four G10 Fiberglass trapezoidal fins with a 12” root chord and a 4.7” span."
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "Swept clipped delta",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 15, §3.1.3.4"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "…a swept-clipped delta geometry. Based on simulation testing described in the Preliminary Design Review, this fin shape shows an advantage for center of pressure and manufacturability."
+              },
+              "note": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "Tapered swept",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 8, Fin Geometry"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "A tapered swept fin geometry was chosen to balance stability, drag reduction, and flutter resistance."
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "notSetYet",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "root",
+          "section": "Geometry",
+          "label": "Root chord",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "12 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 9, §3.2"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The design consists of four G10 Fiberglass trapezoidal fins with a 12” root chord and a 4.7” span."
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "10 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 15, §3.1.3.4"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "It has a 10 inch root chord and a height of 5.250 inches."
+              },
+              "note": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "10 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 8, Table 3"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Parameter",
+                  "Value (in)"
+                ],
+                "rows": [
+                  [
+                    "Root chord",
+                    "10"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "value",
+              "value": "Over 10 in",
+              "compareKey": null,
+              "designNote": "Design range",
+              "flag": null,
+              "source": {
+                "id": "finsdr1",
+                "location": null
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "RC > 10"
+              },
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "tip",
+          "section": "Geometry",
+          "label": "Tip chord",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "6 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 22, Table 3.7"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Component",
+                  "Full-Scale [in]",
+                  "Subscale [in]",
+                  "Ideal Subscale [in]",
+                  "%-Difference"
+                ],
+                "rows": [
+                  [
+                    "Tip",
+                    "6",
+                    "2.4",
+                    "2.40",
+                    "0.00%"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "4 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 37, Table 3.3"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Component",
+                  "Full Scale [in]",
+                  "Subscale – Ideal [in]",
+                  "Subscale – Selected [in]",
+                  "Real Scale Factor"
+                ],
+                "rows": [
+                  [
+                    "Tip Chord",
+                    "4",
+                    "2.42",
+                    "2.42",
+                    "60.6%"
+                  ]
+                ]
+              },
+              "note": "This table is in the subscale section. The CDR says it reflects the leading design from PDR."
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "2 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 8, Table 3"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Parameter",
+                  "Value (in)"
+                ],
+                "rows": [
+                  [
+                    "Tip chord",
+                    "2"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "value",
+              "value": "1 to 8 in",
+              "compareKey": null,
+              "designNote": "Design range",
+              "flag": null,
+              "source": {
+                "id": "finsdr1",
+                "location": null
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "TC 1-8"
+              },
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "span",
+          "section": "Geometry",
+          "label": "Span",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "4.7 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 9, §3.2"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The design consists of four G10 Fiberglass trapezoidal fins with a 12” root chord and a 4.7” span."
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "5.25 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 15, §3.1.3.4"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "It has a 10 inch root chord and a height of 5.250 inches."
+              },
+              "note": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "5.25 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 8, Table 3"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Parameter",
+                  "Value (in)"
+                ],
+                "rows": [
+                  [
+                    "Semi-span",
+                    "5.25"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "value",
+              "value": "5.5 to 6 in",
+              "compareKey": null,
+              "designNote": "Design range",
+              "flag": null,
+              "source": {
+                "id": "finsdr1",
+                "location": null
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Height 5.5-6"
+              },
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "sweep",
+          "section": "Geometry",
+          "label": "Sweep length",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "3 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 22, Table 3.7"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Component",
+                  "Full-Scale [in]",
+                  "Subscale [in]",
+                  "Ideal Subscale [in]",
+                  "%-Difference"
+                ],
+                "rows": [
+                  [
+                    "Sweep",
+                    "3",
+                    "1.2",
+                    "1.20",
+                    "0.00%"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "8 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 37, Table 3.3"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Component",
+                  "Full Scale [in]",
+                  "Subscale – Ideal [in]",
+                  "Subscale – Selected [in]",
+                  "Real Scale Factor"
+                ],
+                "rows": [
+                  [
+                    "Sweep",
+                    "8",
+                    "4.85",
+                    "4.85",
+                    "60.6%"
+                  ]
+                ]
+              },
+              "note": "This table is in the subscale section. The CDR says it reflects the leading design from PDR."
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "10 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 8, Table 3"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Parameter",
+                  "Value (in)"
+                ],
+                "rows": [
+                  [
+                    "Sweep length",
+                    "10"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "value",
+              "value": "2 to 10 in",
+              "compareKey": null,
+              "designNote": "Design range",
+              "flag": null,
+              "source": {
+                "id": "finsdr1",
+                "location": null
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Sweep 2-10"
+              },
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "thick",
+          "section": "Geometry",
+          "label": "Thickness",
+          "cells": {
+            "2023-24": {
+              "status": "notInDocs",
+              "note": "No fin thickness in the 2023–24 CDR text.",
+              "seeComponent": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "0.1875 in",
+              "compareKey": "3/16",
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 37, Table 3.3"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Component",
+                  "Full Scale [in]",
+                  "Subscale – Ideal [in]",
+                  "Subscale – Selected [in]",
+                  "Real Scale Factor"
+                ],
+                "rows": [
+                  [
+                    "Fin Thickness",
+                    "0.1875",
+                    "0.11",
+                    "0.13",
+                    "66.7%"
+                  ]
+                ]
+              },
+              "note": "This table is in the subscale section. The CDR says it reflects the leading design from PDR."
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "0.187 in",
+              "compareKey": "3/16",
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 8, Table 3"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Parameter",
+                  "Value (in)"
+                ],
+                "rows": [
+                  [
+                    "Thickness",
+                    "0.187"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "value",
+              "value": "3/16 or 1/4 in",
+              "compareKey": null,
+              "designNote": "Two options",
+              "flag": null,
+              "source": {
+                "id": "finsdr1",
+                "location": null
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Thickness 3/16 or 1/4"
+              },
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "material",
+          "section": "Material and attachment",
+          "label": "Material",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "G10 fiberglass",
+              "compareKey": "g10",
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 9, §3.2"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The design consists of four G10 Fiberglass trapezoidal fins with a 12” root chord and a 4.7” span."
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "G10 fiberglass (Wildman)",
+              "compareKey": "g10",
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 15, §3.1.3.4"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Each of the 4 fins will be made of G10 Wildman fiberglass. This fiberglass proved to be the most manufacturable and familiar material available to the team."
+              },
+              "note": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "Aluminum 6061-T6",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 8, Fin Geometry"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The fins were initially to be made of G10 fiberglass, yet no design could be achieved with this material that would meet our apogee and stability goals whilst meeting the required 50% flutter margin. Instead, aluminum 6061-T6 was selected, which has a five-times-higher shear modulus (3770 ksi) than G10, has more predictable material properties, and is still cost-effective."
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "value",
+              "value": "Not decided",
+              "compareKey": null,
+              "designNote": "Open",
+              "flag": null,
+              "source": {
+                "id": "finsdr1",
+                "location": null
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Finalize Fin Geometry and Material"
+              },
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "attach",
+          "section": "Material and attachment",
+          "label": "Attachment",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "Two-piece clamps, 3D-printed ABS",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 2, §2.1 and pp. 10–11"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Two Piece Modular Fin Clamp … The fins are held into the clamps using ¼”-20 hardware. … The clamps are 3D printed using ABS due to its stiffness and strength to weight ratio."
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "Clamps, 3 bolt sets per fin",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 17, §3.1"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Two clamps are fastened to either side of each fiberglass fin using 3 sets of 1/4-20 socket button head cap screws and hex nuts."
+              },
+              "note": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "Split-ring modular fin can",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "abstract",
+                "location": "Extended abstract"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The modular fin can structure consists of a thrust plate, split-ring “bananas” and forward centering ring."
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "notSetYet",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "active",
+          "section": "Material and attachment",
+          "label": "Active control",
+          "cells": {
+            "2023-24": {
+              "status": "notInDocs",
+              "note": null,
+              "seeComponent": null
+            },
+            "2024-25": {
+              "status": "notInDocs",
+              "note": "2024–25 flew a separate active drag system, not fin control.",
+              "seeComponent": "active-drag"
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "None",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "finsdr1",
+                "location": null
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "No active control component"
+              },
+              "note": "From the 2026–27 design review's summary of last year's fins."
+            },
+            "2026-27": {
+              "status": "value",
+              "value": "Servo-driven fin tab",
+              "compareKey": null,
+              "designNote": "Concept",
+              "flag": null,
+              "source": {
+                "id": "finsdr1",
+                "location": null
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Fin Tab: 10% of total fin area; Attachment: Steel hinge; Connection: direct drive"
+              },
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "flutter",
+          "section": "Analysis",
+          "label": "Flutter margin",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "Not analyzed",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "pp. 16–17, §3.2"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Aeroelastic fin flutter and divergence are not a concern for the subsonic velocities encountered during flight."
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "notInDocs",
+              "note": "The CDR lists a Fin Flutter Velocity Margin appendix (A.3, p. 239), but its text can't be read from the PDF. Someone needs to type the number in.",
+              "seeComponent": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "+87.85%",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "abstract",
+                "location": "Extended abstract"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "…the fin material was switched to aluminum 6061-T6, yielding a flutter velocity of 1752.61 ft/s (534.20 m/s), an 87.85% margin over the expected maximum velocity."
+              },
+              "note": null,
+              "alsoIn": {
+                "source": {
+                  "id": "flutter",
+                  "location": "Calculator2 tab"
+                },
+                "evidence": {
+                  "type": "values",
+                  "text": "Aluminum: 1752.61 ft/s, 87.85% over 933 ft/s"
+                }
+              }
+            },
+            "2026-27": {
+              "status": "value",
+              "value": "At least 50%",
+              "compareKey": null,
+              "designNote": "Requirement",
+              "flag": null,
+              "source": {
+                "id": "finsdr1",
+                "location": null
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Flutter (Vf ≥ 1.5 VMAX)"
+              },
+              "note": null
+            }
+          }
+        }
+      ],
+      "changes": [
+        {
+          "season": "2023-24",
+          "label": "2023–24, between PDR and CDR",
+          "items": [
+            {
+              "parameter": "Span",
+              "rowId": "span",
+              "from": "5 in",
+              "to": "4.7 in",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "Marginal change to hit target stability margin",
+                "source": {
+                  "id": "sl24cdr",
+                  "location": "p. 2, §2.1"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Fin clamp",
+              "rowId": "attach",
+              "from": "Short clamp with dual fasteners",
+              "to": "Two-piece modular fin clamp",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "The original fin clamp design did not sufficiently support estimated recovery loads",
+                "source": {
+                  "id": "sl24cdr",
+                  "location": "p. 2, §2.1"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            }
+          ]
+        },
+        {
+          "season": "2024-25",
+          "label": "2023–24 to 2024–25",
+          "items": [
+            {
+              "parameter": "Planform",
+              "rowId": "shape",
+              "from": "Trapezoidal",
+              "to": "Swept clipped delta",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "Based on simulation testing described in the Preliminary Design Review, this fin shape shows an advantage for center of pressure and manufacturability.",
+                "source": {
+                  "id": "sl25cdr",
+                  "location": "p. 15"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Root chord",
+              "rowId": "root",
+              "from": "12 in",
+              "to": "10 in",
+              "kept": null,
+              "goal": null,
+              "reason": null,
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Material",
+              "rowId": "material",
+              "from": null,
+              "to": null,
+              "kept": "G10 fiberglass",
+              "goal": null,
+              "reason": {
+                "text": "This fiberglass proved to be the most manufacturable and familiar material available to the team.",
+                "source": {
+                  "id": "sl25cdr",
+                  "location": "p. 15"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Fin clamps",
+              "rowId": "attach",
+              "from": null,
+              "to": null,
+              "kept": null,
+              "goal": "Lighter clamps with fewer fasteners",
+              "reason": {
+                "text": "Based on last year’s fin clamps, the goal for this project is to reduce the weight and number of fasteners.",
+                "source": {
+                  "id": "fincan",
+                  "location": null
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            }
+          ]
+        },
+        {
+          "season": "2025-26",
+          "label": "2024–25 to 2025–26",
+          "items": [
+            {
+              "parameter": "Material",
+              "rowId": "material",
+              "from": "G10 fiberglass",
+              "to": "Aluminum 6061-T6",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "The fins were initially to be made of G10 fiberglass, yet no design could be achieved with this material that would meet our apogee and stability goals whilst meeting the required 50% flutter margin.",
+                "source": {
+                  "id": "irec26",
+                  "location": "p. 8"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Attachment",
+              "rowId": "attach",
+              "from": "Bolted clamps",
+              "to": "Split-ring fin can",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "Given the increased structural loads and aerodynamic effects for a 10k ft apogee flight, we aimed to develop a split-ring fin can that is robust and flutter-resistant.",
+                "source": {
+                  "id": "abstract",
+                  "location": null
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Tip chord",
+              "rowId": "tip",
+              "from": "4 in",
+              "to": "2 in",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "…the 2 in tip chord reduces fin area at the tip, lowering drag and decreasing the bending loads that contribute to flutter.",
+                "source": {
+                  "id": "irec26",
+                  "location": "p. 8"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Sweep length",
+              "rowId": "sweep",
+              "from": "8 in",
+              "to": "10 in",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "The 10 in sweep length reduces aerodynamic drag.",
+                "source": {
+                  "id": "irec26",
+                  "location": "p. 8"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            }
+          ]
+        },
+        {
+          "season": "2026-27",
+          "label": "2025–26 to 2026–27, in design",
+          "items": [
+            {
+              "parameter": "Active control",
+              "rowId": "active",
+              "from": "None",
+              "to": "Servo-driven fin tab",
+              "kept": null,
+              "goal": null,
+              "reason": null,
+              "note": "The slides title the project “Active Aero, Python Open Rocket Project” but don't say why.",
+              "source": {
+                "id": "finsdr1",
+                "location": null
+              },
+              "related": null
+            }
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "season": "2023-24",
+          "kind": "Analysis",
+          "title": "Fin FEA at 5° angle of attack",
+          "date": null,
+          "result": {
+            "label": "Passed",
+            "tone": "success"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "At an angle of attack of 5 degree the maximum aerodynamic load is 71.21 lbf. … The maximum von Mises stress is 11950 psi which is less than the ultimate tensile stress of fiberglass."
+          },
+          "extra": null,
+          "source": {
+            "id": "sl24cdr",
+            "location": "p. 10"
+          }
+        },
+        {
+          "season": "2023-24",
+          "kind": "Assembly",
+          "title": "Fin slots too tight",
+          "date": null,
+          "result": {
+            "label": "Problem",
+            "tone": "attention"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "Last year → tolerance on slots was a problem (we sanded down the slots a lot to slide the fins in)"
+          },
+          "extra": null,
+          "source": {
+            "id": "fincan",
+            "location": "Written the following season"
+          }
+        },
+        {
+          "season": "2024-25",
+          "kind": "Flight test",
+          "title": "Full-scale flight test 1",
+          "date": null,
+          "result": {
+            "label": "Problem",
+            "tone": "attention"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "Fin Can: Assembly was really hard"
+          },
+          "extra": null,
+          "source": {
+            "id": "ft1_2425",
+            "location": null
+          }
+        },
+        {
+          "season": "2025-26",
+          "kind": "Analysis",
+          "title": "Flutter check, G10 against aluminum",
+          "date": null,
+          "result": {
+            "label": "G10 failed",
+            "tone": "attention"
+          },
+          "evidence": {
+            "type": "values",
+            "text": "G10: 762.31 ft/s, −21.81% margin over 975 ft/s. Aluminum 6061-T6: 1752.61 ft/s, 87.85% margin over 933 ft/s."
+          },
+          "extra": null,
+          "source": {
+            "id": "flutter",
+            "location": "Calculator2 tab"
+          }
+        },
+        {
+          "season": "2025-26",
+          "kind": "Ground test",
+          "title": "Fin can static load test",
+          "date": null,
+          "result": {
+            "label": "Above prediction",
+            "tone": "attention"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "At 568 N, the maximum deflection was 13.76 mm, exceeding the FEA prediction (6.05 mm) due to fixture tilting and differences in load application."
+          },
+          "extra": null,
+          "source": {
+            "id": "abstract",
+            "location": null
+          }
+        },
+        {
+          "season": "2025-26",
+          "kind": "Flight test",
+          "title": "Flight tests 1 and 2",
+          "date": "Mar 8 and Apr 19, 2026",
+          "result": {
+            "label": "Passed",
+            "tone": "success"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "The split-ring modular fin can system has been successfully assembled and flown in two flight tests of Project ATLAS to date."
+          },
+          "extra": "Max velocity 873 ft/s on FT1 and 763 ft/s on FT2 (IREC report, pp. 35–36).",
+          "source": {
+            "id": "abstract",
+            "location": null
+          }
+        },
+        {
+          "season": "2025-26",
+          "kind": "Maintenance",
+          "title": "Swapping a fin",
+          "date": null,
+          "result": {
+            "label": "Under 10 min",
+            "tone": "success"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "The modularity enables the team to perform individual fin replacements in under 10 minutes."
+          },
+          "extra": null,
+          "source": {
+            "id": "abstract",
+            "location": null
+          }
+        }
+      ],
+      "openItems": [
+        {
+          "season": "2026-27",
+          "kind": "openQuestion",
+          "prefix": null,
+          "text": "How much misalignment tolerance do we want for servo to tab connection?",
+          "textIsQuote": true,
+          "source": {
+            "id": "finsdr1",
+            "location": null
+          }
+        },
+        {
+          "season": "2025-26",
+          "kind": "openQuestion",
+          "prefix": null,
+          "text": "The fatigue behavior of this retainment mechanism should also be compared more in-depth to traditional epoxy methods.",
+          "textIsQuote": true,
+          "source": {
+            "id": "abstract",
+            "location": null
+          }
+        },
+        {
+          "season": "2025-26",
+          "kind": "openQuestion",
+          "prefix": null,
+          "text": "There are several improvements already identified for further development, such as reduced mass, fewer fasteners, and adaptability to varying airframe or motor diameters.",
+          "textIsQuote": true,
+          "source": {
+            "id": "abstract",
+            "location": null
+          }
+        },
+        {
+          "season": "2024-25",
+          "kind": "missingFromDocs",
+          "prefix": null,
+          "text": "No reason is written down for the root chord going from 12 in to 10 in.",
+          "textIsQuote": false,
+          "source": null
+        },
+        {
+          "season": "2024-25",
+          "kind": "missingFromDocs",
+          "prefix": null,
+          "text": "The Decision Log section of the 2024–25 fin can doc is empty.",
+          "textIsQuote": false,
+          "source": {
+            "id": "fincan",
+            "location": null
+          }
+        },
+        {
+          "season": "2024-25",
+          "kind": "missingFromDocs",
+          "prefix": null,
+          "text": "The 2024–25 flutter margin is in CDR Appendix A.3 but can't be read as text.",
+          "textIsQuote": false,
+          "source": {
+            "id": "sl25cdr",
+            "location": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "boat-tail",
+      "name": "Boat tail",
+      "group": "lv",
+      "aliases": [
+        "boattail",
+        "tail cone"
+      ],
+      "note": null,
+      "status": "notStarted",
+      "driveDocs": [
+        {
+          "title": "Boat Tail Design Review 1 (template)",
+          "season": "2026-27",
+          "driveId": "1MGhGW2z5w4a2Gw1nbq2VUWh3bkvEdwpih7HZxrE1tLU",
+          "url": "https://drive.google.com/open?id=1MGhGW2z5w4a2Gw1nbq2VUWh3bkvEdwpih7HZxrE1tLU"
+        }
+      ],
+      "seasonReportsCoverIt": false
+    },
+    {
+      "id": "recovery",
+      "name": "Recovery",
+      "group": "lv",
+      "aliases": [
+        "parachute",
+        "chute",
+        "drogue",
+        "main",
+        "shock cord",
+        "black powder",
+        "ejection",
+        "charges",
+        "deployment"
+      ],
+      "note": null,
+      "status": "draft",
+      "rows": [
+        {
+          "id": "scheme",
+          "section": "Architecture",
+          "label": "Deployment scheme",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "Dual side dual deploy",
+              "compareKey": "dsdd",
+              "designNote": null,
+              "flag": "needsCheck",
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 29, §3.4"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Two 3/8-16” steel u-bolts are used on either side of the avionics stack to connect to the main and drogue shock cords."
+              },
+              "note": "The CDR doesn't name the scheme. This was read from the hardware description, so it needs a check."
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "Dual side dual deploy (DSDD)",
+              "compareKey": "dsdd",
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 41, §3.3"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "…we will utilize a dual side dual deployment (DSDD) recovery system, with a drogue parachute deployed at apogee and a main parachute deployed at 550 ft"
+              },
+              "note": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "Dual separation dual deploy (DSDD)",
+              "compareKey": "dsdd",
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 16"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Project ATLAS employs a standard Dual-Separation Dual-Deploy (DSDD) recovery architecture."
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "value",
+              "value": "Single separation dual deploy (SSDD)",
+              "compareKey": null,
+              "designNote": "Concept",
+              "flag": null,
+              "source": {
+                "id": "recdr1",
+                "location": null
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Single Separation Dual Deploy … Relies on Tender Descenders and cable cutters for delayed deployment"
+              },
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "main-alt",
+          "section": "Architecture",
+          "label": "Main deploys at",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "600 ft",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 35, §3.5.4"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Even though the main parachute is set to deploy at exactly 600 ft we cannot assume that the velocity instantly changes at exactly the same time."
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "550 ft",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 41, §3.3"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "…a main parachute deployed at 550 ft"
+              },
+              "note": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "1,000 ft",
+              "compareKey": null,
+              "designNote": null,
+              "flag": "documentsDisagree",
+              "source": {
+                "id": "irec26",
+                "location": "p. 16"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The second deployment event occurs at 1,000 ft. AGL"
+              },
+              "note": "Same report, two numbers. The design section says 1,000 ft. Both flight test write-ups say 600 ft.",
+              "otherSource": {
+                "value": "600 ft",
+                "source": {
+                  "id": "irec26",
+                  "location": "pp. 35–36, flight test setups"
+                },
+                "evidence": {
+                  "type": "quote",
+                  "text": "Predicted apogee: 7350 ft, main parachute deployment at 600 ft"
+                }
+              }
+            },
+            "2026-27": {
+              "status": "notSetYet",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "drogue",
+          "section": "Parachutes",
+          "label": "Drogue parachute",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "18 in elliptical",
+              "compareKey": "18",
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 28, §3.4"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The booster section includes an 18” elliptical parachute. The elliptical shape was chosen for stability in low-wind conditions."
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "18 in",
+              "compareKey": "18",
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 42, §3.3.1.3"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The two parachutes used will consist of an 18” diameter drogue parachute and a larger 120” diameter main parachute."
+              },
+              "note": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "24 in Rocketman Standard",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 17"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "we chose a 24 inch diameter Rocketman Standard parachute with a Cd of 1.6 for drogue, and a 96 inch diameter FruityChutes iris parachute with a Cd of 2.2 for main."
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "notSetYet",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "main",
+          "section": "Parachutes",
+          "label": "Main parachute",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "96 in Iris Ultra",
+              "compareKey": "96",
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 28, §3.4"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The booster section includes an Iris Ultra 96” standard parachute."
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "120 in",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 42, §3.3.1.3"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The two parachutes used will consist of an 18” diameter drogue parachute and a larger 120” diameter main parachute."
+              },
+              "note": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "96 in FruityChutes Iris",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 17"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "we chose a 24 inch diameter Rocketman Standard parachute with a Cd of 1.6 for drogue, and a 96 inch diameter FruityChutes iris parachute with a Cd of 2.2 for main."
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "notSetYet",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "drogue-chg",
+          "section": "Black powder charges",
+          "label": "Drogue charge, primary / backup",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "5 g / 6 g",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 30, Table 3.13"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Section",
+                  "Primary [g]",
+                  "Backup [g]"
+                ],
+                "rows": [
+                  [
+                    "Drogue",
+                    "5",
+                    "6"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "2 g / 2.5 g",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 42, §3.3.1.6"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Based on these calculations, a conservative sizes of 2g primary, 2.5g backup for drogue deployment and 5g primary, 5.5g backup for main parachute deployment were chosen."
+              },
+              "note": "After flight test 1 the team wrote “Drogue charge must be upsized (to 2.5 g)”."
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "4 g / 5 g",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 32, Appendix A"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Drogue Parachute Information",
+                  "Value"
+                ],
+                "rows": [
+                  [
+                    "Primary deployment charge",
+                    "8.82 × 10−3 lbm (4 g)"
+                  ],
+                  [
+                    "Backup deployment charge",
+                    "1.1 × 10−2 lbm (5 g)"
+                  ]
+                ]
+              },
+              "note": "Raised from 3.5 g / 4.375 g after the March 5, 2026 ground test (p. 34)."
+            },
+            "2026-27": {
+              "status": "notSetYet",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "main-chg",
+          "section": "Black powder charges",
+          "label": "Main charge, primary / backup",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "4 g / 5 g",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 30, Table 3.13"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Section",
+                  "Primary [g]",
+                  "Backup [g]"
+                ],
+                "rows": [
+                  [
+                    "Main",
+                    "4",
+                    "5"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "5 g / 5.5 g",
+              "compareKey": null,
+              "designNote": null,
+              "flag": "documentsDisagree",
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 42, §3.3.1.6"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Based on these calculations, a conservative sizes of 2g primary, 2.5g backup for drogue deployment and 5g primary, 5.5g backup for main parachute deployment were chosen."
+              },
+              "note": "The CDR and the flight test 1 notes give different backup charges.",
+              "otherSource": {
+                "value": "5.0 g / 6.5 g",
+                "source": {
+                  "id": "ft1_2425",
+                  "location": null
+                },
+                "evidence": {
+                  "type": "values",
+                  "text": "Main: primary 5.0 g, backup 6.5 g"
+                }
+              }
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "4 g / 5 g",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 32, Appendix A"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Main Parachute Information",
+                  "Value"
+                ],
+                "rows": [
+                  [
+                    "Primary deployment charge",
+                    "8.82 × 10−3 lbm (4 g)"
+                  ],
+                  [
+                    "Backup deployment charge",
+                    "1.1 × 10−2 lbm (5 g)"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "notSetYet",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "cord",
+          "section": "Harness and electronics",
+          "label": "Shock cord",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "⅜ in nylon, 3 ft",
+              "compareKey": null,
+              "designNote": null,
+              "flag": "needsCheck",
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 28, §3.4"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The booster section includes a ⅜” x 3’ nylon shock cord, which is used to tether the drogue and main parachutes, as well as the sections of the launch vehicle following parachute deployment."
+              },
+              "note": "Copied as written. Worth confirming the length with someone from that season."
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "9/16 in nylon, 50 ft drogue side, 30 ft main side",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 42, §3.3.1.4"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "Based on the predicted shock load of 2465.22 lbf, 9/16” thick nylon webbing will be sufficient. … 50’ of shock cord therefore connects the booster and avionics stack, and 30’ of shock cord connects the avionics stack to nose cone assembly."
+              },
+              "note": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "0.5 in, 42 ft drogue, 30 ft main",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 32, Appendix A"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Parachute shock cords",
+                  "Width, Length"
+                ],
+                "rows": [
+                  [
+                    "Drogue Shock Cord",
+                    "0.5 in, 42 ft"
+                  ],
+                  [
+                    "Main Shock Cord",
+                    "0.5 in, 30 ft"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "notSetYet",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "fc",
+          "section": "Harness and electronics",
+          "label": "Flight computers",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "TeleMega, EasyMini backup",
+              "compareKey": "tm-em",
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 30, §3.4.4"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The two flight computers used in the recovery system are the AltusMetrum TeleMega (primary) and AltusMetrum EasyMini (backup)."
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "value",
+              "value": "TeleMega, EasyMini backup",
+              "compareKey": "tm-em",
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl25cdr",
+                "location": "p. 43, §3.3.1.7"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "2 different altimeters from the Altus Metrum family were chosen to form the backbone of the system: the TeleMega(main) and EasyMini(backup)."
+              },
+              "note": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "TeleMega, Blue Raven backup",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 16"
+              },
+              "evidence": {
+                "type": "quote",
+                "text": "The avionics subsystem uses two COTS flight computers, the Altus Metrum TeleMega and the Blue Raven. … The Blue Raven is the backup computer."
+              },
+              "note": null
+            },
+            "2026-27": {
+              "status": "notSetYet",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "v-drogue",
+          "section": "Predicted descent rate",
+          "label": "Under drogue",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "88.94 ft/s",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 36, Table 3.19"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Range",
+                  "D [in]",
+                  "W [lbf]",
+                  "V [ft/s]",
+                  "V_new [ft/s]",
+                  "∆h [ft]",
+                  "t [s]"
+                ],
+                "rows": [
+                  [
+                    "Apogee–600ft",
+                    "18",
+                    "36.55",
+                    "88.94",
+                    "88.94",
+                    "4400",
+                    "49.47"
+                  ]
+                ]
+              },
+              "note": null
+            },
+            "2024-25": {
+              "status": "notInDocs",
+              "note": "No full-scale prediction found in the CDR text.",
+              "seeComponent": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "80.4 ft/s",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 32, Appendix A"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Drogue Parachute Information",
+                  "Value"
+                ],
+                "rows": [
+                  [
+                    "Deployment altitude",
+                    "10,000 ft"
+                  ],
+                  [
+                    "Descent rate",
+                    "80.4 ft/s"
+                  ]
+                ]
+              },
+              "note": "Measured in flight: 52 ft/s on FT1, 54 ft/s on FT2 (pp. 35–36)."
+            },
+            "2026-27": {
+              "status": "notSetYet",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "v-main",
+          "section": "Predicted descent rate",
+          "label": "Under main",
+          "cells": {
+            "2023-24": {
+              "status": "value",
+              "value": "16.68 ft/s",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "sl24cdr",
+                "location": "p. 36, Table 3.19"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Range",
+                  "D [in]",
+                  "W [lbf]",
+                  "V [ft/s]",
+                  "V_new [ft/s]",
+                  "∆h [ft]",
+                  "t [s]"
+                ],
+                "rows": [
+                  [
+                    "600ft–400ft",
+                    "96",
+                    "36.55",
+                    "16.68",
+                    "52.81",
+                    "200",
+                    "3.79"
+                  ],
+                  [
+                    "400ft–Ground",
+                    "96",
+                    "31.55",
+                    "15.49",
+                    "15.49",
+                    "400",
+                    "25.82"
+                  ]
+                ]
+              },
+              "note": "Drops to 15.49 ft/s after the glider leaves at 400 ft (same table)."
+            },
+            "2024-25": {
+              "status": "notInDocs",
+              "note": "No full-scale prediction found in the CDR text.",
+              "seeComponent": null
+            },
+            "2025-26": {
+              "status": "value",
+              "value": "17.1 ft/s",
+              "compareKey": null,
+              "designNote": null,
+              "flag": null,
+              "source": {
+                "id": "irec26",
+                "location": "p. 32, Appendix A"
+              },
+              "evidence": {
+                "type": "table",
+                "header": [
+                  "Main Parachute Information",
+                  "Value"
+                ],
+                "rows": [
+                  [
+                    "Deployment altitude",
+                    "1,000 ft"
+                  ],
+                  [
+                    "Descent rate",
+                    "17.1 ft/s"
+                  ]
+                ]
+              },
+              "note": "Measured in flight: 13 ft/s on FT1, 22 ft/s on FT2 (pp. 35–36)."
+            },
+            "2026-27": {
+              "status": "notSetYet",
+              "note": null
+            }
+          }
+        }
+      ],
+      "changes": [
+        {
+          "season": "2023-24",
+          "label": "2023–24, at CDR",
+          "items": [
+            {
+              "parameter": "Charge size",
+              "rowId": "drogue-chg",
+              "from": null,
+              "to": null,
+              "kept": null,
+              "goal": "Charges set above the calculated amount",
+              "reason": {
+                "text": "This increased size reflects the known understanding that charges that are substantially smaller than the rule of thumb of 1-inch = 1-gram do not work well.",
+                "source": {
+                  "id": "sl24cdr",
+                  "location": "p. 30"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            }
+          ]
+        },
+        {
+          "season": "2024-25",
+          "label": "2023–24 to 2024–25",
+          "items": [
+            {
+              "parameter": "Drogue charge",
+              "rowId": "drogue-chg",
+              "from": "5 g / 6 g",
+              "to": "2 g / 2.5 g",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "Based on these calculations, a conservative sizes of 2g primary, 2.5g backup for drogue deployment … were chosen.",
+                "source": {
+                  "id": "sl25cdr",
+                  "location": "p. 42"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Main parachute",
+              "rowId": "main",
+              "from": "96 in",
+              "to": "120 in",
+              "kept": null,
+              "goal": null,
+              "reason": null,
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Main deploys at",
+              "rowId": "main-alt",
+              "from": "600 ft",
+              "to": "550 ft",
+              "kept": null,
+              "goal": null,
+              "reason": null,
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Shock cord",
+              "rowId": "cord",
+              "from": "⅜ in",
+              "to": "9/16 in, drogue side longer",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "Drogue shock cord is longer to prevent the booster colliding with the main parachute during ejection.",
+                "source": {
+                  "id": "sl25cdr",
+                  "location": "p. 42"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            }
+          ]
+        },
+        {
+          "season": "2025-26",
+          "label": "2024–25 to 2025–26",
+          "items": [
+            {
+              "parameter": "Drogue parachute",
+              "rowId": "drogue",
+              "from": "18 in",
+              "to": "24 in Rocketman Standard",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "The Rocketman drogue parachute was chosen due to its resistance to deployment at high speeds, which is beneficial in the case of late deployment or deployment at high horizontal velocities.",
+                "source": {
+                  "id": "irec26",
+                  "location": "p. 17"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Main parachute",
+              "rowId": "main",
+              "from": "120 in",
+              "to": "96 in FruityChutes Iris",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "FruityChutes was chosen for the main parachute due to their parachutes’ small packing volume and high Cd values.",
+                "source": {
+                  "id": "irec26",
+                  "location": "p. 17"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Drogue charge",
+              "rowId": "drogue-chg",
+              "from": "2 g / 2.5 g",
+              "to": "4 g / 5 g",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "To better facilitate drogue parachute deployment, we decided to increase the drogue ejection black powder charges from 3.5 g for primary and 4.375 g for backup, to 4 g for primary and 5 g.",
+                "source": {
+                  "id": "irec26",
+                  "location": "p. 34"
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": null
+            },
+            {
+              "parameter": "Backup flight computer",
+              "rowId": "fc",
+              "from": "EasyMini",
+              "to": "Blue Raven",
+              "kept": null,
+              "goal": null,
+              "reason": null,
+              "note": null,
+              "source": null,
+              "related": null
+            }
+          ]
+        },
+        {
+          "season": "2026-27",
+          "label": "2025–26 to 2026–27, in design",
+          "items": [
+            {
+              "parameter": "Deployment scheme",
+              "rowId": "scheme",
+              "from": "DSDD",
+              "to": "SSDD",
+              "kept": null,
+              "goal": null,
+              "reason": {
+                "text": "Previously, DSDD took up too much space.",
+                "source": {
+                  "id": "recdr1",
+                  "location": null
+                }
+              },
+              "note": null,
+              "source": null,
+              "related": {
+                "text": "…we realized there was very limited space left for the drogue recovery hardware in the airframe.",
+                "source": {
+                  "id": "irec26",
+                  "location": "p. 29, lessons learned"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "season": "2023-24",
+          "kind": "Flight test",
+          "title": "Flight test 4",
+          "date": null,
+          "result": {
+            "label": "Problem",
+            "tone": "attention"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "23-24 FT4 failed when both drogue charges ignited but failed to separate → double the backup"
+          },
+          "extra": null,
+          "source": {
+            "id": "tome",
+            "location": null
+          }
+        },
+        {
+          "season": "2023-24",
+          "kind": "Team note",
+          "title": "Stack hit the main parachute",
+          "date": null,
+          "result": {
+            "label": "Problem",
+            "tone": "attention"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "In a dual-side dual-deploy you should design such that the main parachute is ejected HIGHER UP than everything else attached to the stack to prevent the rest of the stack from crashing into and damaging it (like we did 23-24)"
+          },
+          "extra": null,
+          "source": {
+            "id": "tome",
+            "location": null
+          }
+        },
+        {
+          "season": "2024-25",
+          "kind": "Subscale flight",
+          "title": "Subscale flight",
+          "date": null,
+          "result": {
+            "label": "Passed",
+            "tone": "success"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "Both drogue and main parachute deployments were nominal, so the vehicle sustained no damage."
+          },
+          "extra": "Measured: 61.8 ft/s under drogue, 15.8 ft/s under main.",
+          "source": {
+            "id": "sl25cdr",
+            "location": "p. 35"
+          }
+        },
+        {
+          "season": "2024-25",
+          "kind": "Flight test",
+          "title": "Full-scale flight test 1",
+          "date": null,
+          "result": {
+            "label": "Problem",
+            "tone": "attention"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "Problem: Primary charges failed to deploy drogue, backup charges required"
+          },
+          "extra": "Same notes: “Problem: Main recovery harness tangling with antennae, no impact on results”.",
+          "source": {
+            "id": "ft1_2425",
+            "location": null
+          }
+        },
+        {
+          "season": "2025-26",
+          "kind": "Ground test",
+          "title": "Ejection ground test",
+          "date": "Mar 5, 2026, Evanston",
+          "result": {
+            "label": "Charges raised",
+            "tone": "attention"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "Ground testing confirmed the effectiveness of the drogue and main parachute charges in separating the launch vehicle sections"
+          },
+          "extra": "Drogue charges went from 3.5 g / 4.375 g to 4 g / 5 g after this test.",
+          "source": {
+            "id": "irec26",
+            "location": "p. 34"
+          }
+        },
+        {
+          "season": "2025-26",
+          "kind": "Flight test",
+          "title": "Flight test 1, L1940",
+          "date": "Mar 8, 2026, Michiana",
+          "result": {
+            "label": "Passed",
+            "tone": "success"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "Launch vehicle successfully reached an apogee of 7175 ft, with drogue and main parachute deployment and safe recovery."
+          },
+          "extra": "Measured: 52 ft/s under drogue, 13 ft/s under main. Backup Blue Raven data couldn't be pulled over USB, so the team now downloads it over Bluetooth on site.",
+          "source": {
+            "id": "irec26",
+            "location": "p. 35"
+          }
+        },
+        {
+          "season": "2025-26",
+          "kind": "Flight test",
+          "title": "Flight test 2, M1315",
+          "date": "Apr 19, 2026, Pence",
+          "result": {
+            "label": "Problem",
+            "tone": "attention"
+          },
+          "evidence": {
+            "type": "quote",
+            "text": "…the payload’s parachute was insufficiently constrained in the vehicle, and was exposed to the outside airflow prior to full payload deployment. This quickly led to entanglement with the drogue shock cord, causing the payload to remain coupled to the vehicle through descent."
+          },
+          "extra": "Vehicle recovered. Measured: 54 ft/s under drogue, 22 ft/s under main (p. 36).",
+          "source": {
+            "id": "irec26",
+            "location": "p. 29"
+          }
+        }
+      ],
+      "openItems": [
+        {
+          "season": "2026-27",
+          "kind": "openQuestion",
+          "prefix": "Requirement to verify",
+          "text": "Tender descenders and cable cutters execute at correct time/Altitude",
+          "textIsQuote": true,
+          "source": {
+            "id": "recdr1",
+            "location": null
+          }
+        },
+        {
+          "season": "2025-26",
+          "kind": "openQuestion",
+          "prefix": "Lesson to apply",
+          "text": "In future competition cycles, the added complexity of payload deployment will be weighted as a primary factor in assessing payload mission feasibility.",
+          "textIsQuote": true,
+          "source": {
+            "id": "irec26",
+            "location": null
+          }
+        },
+        {
+          "season": "2025-26",
+          "kind": "missingFromDocs",
+          "prefix": null,
+          "text": "Main deployment altitude: the design section says 1,000 ft and the flight test write-ups say 600 ft.",
+          "textIsQuote": false,
+          "source": {
+            "id": "irec26",
+            "location": null
+          }
+        },
+        {
+          "season": "2024-25",
+          "kind": "missingFromDocs",
+          "prefix": null,
+          "text": "Main backup charge: the CDR says 5.5 g and the flight test 1 notes say 6.5 g.",
+          "textIsQuote": false,
+          "source": null
+        },
+        {
+          "season": "2024-25",
+          "kind": "missingFromDocs",
+          "prefix": null,
+          "text": "No reason is written down for the main parachute going from 96 in to 120 in, then back to 96 in.",
+          "textIsQuote": false,
+          "source": null
+        },
+        {
+          "season": "2025-26",
+          "kind": "missingFromDocs",
+          "prefix": null,
+          "text": "No reason is written down for switching the backup flight computer from EasyMini to Blue Raven.",
+          "textIsQuote": false,
+          "source": null
+        }
+      ],
+      "callouts": [
+        {
+          "title": "Drogue charges were made bigger after a test in each of the last three seasons",
+          "items": [
+            {
+              "season": "2023-24",
+              "quote": "23-24 FT4 failed when both drogue charges ignited but failed to separate → double the backup",
+              "source": {
+                "id": "tome",
+                "location": null
+              }
+            },
+            {
+              "season": "2024-25",
+              "quote": "Problem: Primary charges failed to deploy drogue, backup charges required … Drogue charge must be upsized (to 2.5 g)",
+              "source": {
+                "id": "ft1_2425",
+                "location": null
+              }
+            },
+            {
+              "season": "2025-26",
+              "quote": "To better facilitate drogue parachute deployment, we decided to increase the drogue ejection black powder charges from 3.5 g for primary and 4.375 g for backup, to 4 g for primary and 5 g.",
+              "source": {
+                "id": "irec26",
+                "location": "p. 34"
+              }
+            }
+          ],
+          "context": {
+            "quote": "This increased size reflects the known understanding that charges that are substantially smaller than the rule of thumb of 1-inch = 1-gram do not work well.",
+            "source": {
+              "id": "sl24cdr",
+              "location": "p. 30"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "avionics",
+      "name": "Avionics",
+      "group": "lv",
+      "aliases": [
+        "flight computer",
+        "altimeter",
+        "telemega",
+        "av bay",
+        "avionics bay"
+      ],
+      "note": null,
+      "status": "notStarted",
+      "driveDocs": [
+        {
+          "title": "Avionics Stack Documentation",
+          "season": "2024-25",
+          "driveId": "1X1QVP6b5T6T_h6RlYdrXDmK2TAUp3Pnn8iV-Wf5qoH4",
+          "url": "https://drive.google.com/open?id=1X1QVP6b5T6T_h6RlYdrXDmK2TAUp3Pnn8iV-Wf5qoH4"
+        },
+        {
+          "title": "Avionics Design Review 1",
+          "season": "2025-26",
+          "driveId": "1k4XvzdNwmGseG1P-8vNkCI6nAUxW6YgqQU_6mOdLfWc",
+          "url": "https://drive.google.com/open?id=1k4XvzdNwmGseG1P-8vNkCI6nAUxW6YgqQU_6mOdLfWc"
+        },
+        {
+          "title": "Avionics Design Review 2",
+          "season": "2025-26",
+          "driveId": "1ZxHxvD_6j3WDHpjDtWzU5j4uUkeVR7nJQpSw7wy05cU",
+          "url": "https://drive.google.com/open?id=1ZxHxvD_6j3WDHpjDtWzU5j4uUkeVR7nJQpSw7wy05cU"
+        },
+        {
+          "title": "Avionics Design Review 1",
+          "season": "2026-27",
+          "driveId": "1GCVOs2L_gvXLdxPdJpfK9rAoOPkWYdw2EkUT5AG1FbI",
+          "url": "https://drive.google.com/open?id=1GCVOs2L_gvXLdxPdJpfK9rAoOPkWYdw2EkUT5AG1FbI"
+        }
+      ],
+      "seasonReportsCoverIt": true
+    },
+    {
+      "id": "ballast",
+      "name": "Ballast",
+      "group": "lv",
+      "aliases": [
+        "ballast system",
+        "mass"
+      ],
+      "note": null,
+      "status": "notStarted",
+      "driveDocs": [
+        {
+          "title": "Ballast documentation",
+          "season": "2024-25",
+          "driveId": "19bVkjbMQQgraukOy1AQ8U2ax_JcfFlOCfioH53ywJXI",
+          "url": "https://drive.google.com/open?id=19bVkjbMQQgraukOy1AQ8U2ax_JcfFlOCfioH53ywJXI"
+        },
+        {
+          "title": "Ballast Design Review 1",
+          "season": "2025-26",
+          "driveId": "1nR6R8nCUVdxAzQoKNrMIbjHIZuyqaNKUDI7EKDVnzmE",
+          "url": "https://drive.google.com/open?id=1nR6R8nCUVdxAzQoKNrMIbjHIZuyqaNKUDI7EKDVnzmE"
+        },
+        {
+          "title": "Ballast Design Review 2",
+          "season": "2025-26",
+          "driveId": "1L_czoCP_0_Mzj7pHRxt6Ut6dcu9RePL0u7awhZ7-_U4",
+          "url": "https://drive.google.com/open?id=1L_czoCP_0_Mzj7pHRxt6Ut6dcu9RePL0u7awhZ7-_U4"
+        }
+      ],
+      "seasonReportsCoverIt": true
+    },
+    {
+      "id": "onboard-video",
+      "name": "Onboard video",
+      "group": "lv",
+      "aliases": [
+        "camera",
+        "video",
+        "vtx"
+      ],
+      "note": null,
+      "status": "notStarted",
+      "driveDocs": [
+        {
+          "title": "Onboard video documentation",
+          "season": "2024-25",
+          "driveId": "1lJXXdGD7u5o0zpKcizhzWixPVeVLxKE8V3A--oWj7_0",
+          "url": "https://drive.google.com/open?id=1lJXXdGD7u5o0zpKcizhzWixPVeVLxKE8V3A--oWj7_0"
+        },
+        {
+          "title": "Onboard Video Design Review 1",
+          "season": "2025-26",
+          "driveId": "1zTDSXTqdA3RAO09rjGcxw-ldYp6KAHVaruELDeAUEDE",
+          "url": "https://drive.google.com/open?id=1zTDSXTqdA3RAO09rjGcxw-ldYp6KAHVaruELDeAUEDE"
+        },
+        {
+          "title": "Onboard Video Design Review 2",
+          "season": "2025-26",
+          "driveId": "1T98ws1g57M2lnFuPtvKdMP8ZO9v5Gl1v-n7Q7IwHen0",
+          "url": "https://drive.google.com/open?id=1T98ws1g57M2lnFuPtvKdMP8ZO9v5Gl1v-n7Q7IwHen0"
+        }
+      ],
+      "seasonReportsCoverIt": true
+    },
+    {
+      "id": "active-drag",
+      "name": "Active drag system",
+      "group": "lv",
+      "aliases": [
+        "ads",
+        "airbrakes",
+        "air brakes",
+        "flaps"
+      ],
+      "note": "2024–25 only",
+      "status": "notStarted",
+      "driveDocs": [
+        {
+          "title": "ADS Integration",
+          "season": "2024-25",
+          "driveId": "1zQNc1xocz1I1miziNNqj0V2zSPimR-mspRBDTOBKHh4",
+          "url": "https://drive.google.com/open?id=1zQNc1xocz1I1miziNNqj0V2zSPimR-mspRBDTOBKHh4"
+        },
+        {
+          "title": "ADS CFD",
+          "season": "2024-25",
+          "driveId": "1gomjFsw29lbqaKYBUcCzoU4Csulq4kx9KqjJSrrch98",
+          "url": "https://drive.google.com/open?id=1gomjFsw29lbqaKYBUcCzoU4Csulq4kx9KqjJSrrch98"
+        }
+      ],
+      "seasonReportsCoverIt": false
+    },
+    {
+      "id": "payload-mech",
+      "name": "Payload structure and deployment",
+      "group": "pm",
+      "aliases": [
+        "payload",
+        "reefing",
+        "payload mount"
+      ],
+      "note": null,
+      "status": "notStarted",
+      "driveDocs": [
+        {
+          "title": "Payload Mounting System",
+          "season": "2024-25",
+          "driveId": "1ps1ycNi27b4S9Fp80NTE0EM7PJJbD7OeHcfslzX8TJs",
+          "url": "https://drive.google.com/open?id=1ps1ycNi27b4S9Fp80NTE0EM7PJJbD7OeHcfslzX8TJs"
+        },
+        {
+          "title": "Payload Reefing Tech Report Figure Set",
+          "season": "2025-26",
+          "driveId": "1rS-LE8dKwboVVxu4Q_YndWrKAN-SGSWSATM2p4phl48",
+          "url": "https://drive.google.com/open?id=1rS-LE8dKwboVVxu4Q_YndWrKAN-SGSWSATM2p4phl48"
+        }
+      ],
+      "seasonReportsCoverIt": false
+    },
+    {
+      "id": "payload-elec",
+      "name": "Payload electronics",
+      "group": "pe",
+      "aliases": [
+        "pcb",
+        "radio",
+        "rf",
+        "power board"
+      ],
+      "note": null,
+      "status": "notStarted",
+      "driveDocs": [
+        {
+          "title": "Payload Radio",
+          "season": "2024-25",
+          "driveId": "1Uoae9gykX51XwWHElLw9vhPe5XzP5dqmra5CNVrHpsg",
+          "url": "https://drive.google.com/open?id=1Uoae9gykX51XwWHElLw9vhPe5XzP5dqmra5CNVrHpsg"
+        },
+        {
+          "title": "Payload Data Collection and PCB",
+          "season": null,
+          "driveId": "1E2OBvoMnnaj3--s_u6vrsRzlwnYGs3aLcna5lTTaIzo",
+          "url": "https://drive.google.com/open?id=1E2OBvoMnnaj3--s_u6vrsRzlwnYGs3aLcna5lTTaIzo"
+        },
+        {
+          "title": "PDR Power Board",
+          "season": "2026-27",
+          "driveId": "1TVgX-El0wnMYY8OrzaeVP01mDnjyyEWELPRGGfRgoi0",
+          "url": "https://drive.google.com/open?id=1TVgX-El0wnMYY8OrzaeVP01mDnjyyEWELPRGGfRgoi0"
+        },
+        {
+          "title": "PDR RF Board",
+          "season": null,
+          "driveId": "1cSFesaWLUh2ihNgC_oK86E4AVPFTvYdHnFgA8SKqk8w",
+          "url": "https://drive.google.com/open?id=1cSFesaWLUh2ihNgC_oK86E4AVPFTvYdHnFgA8SKqk8w"
+        }
+      ],
+      "seasonReportsCoverIt": false
+    },
+    {
+      "id": "safety",
+      "name": "Hazards and FMEA",
+      "group": "sf",
+      "aliases": [
+        "safety",
+        "risk",
+        "fmea",
+        "hazard"
+      ],
+      "note": null,
+      "status": "notStarted",
+      "driveDocs": [
+        {
+          "title": "PDR Safety Risk Assessment and FMEA",
+          "season": "2023-24",
+          "driveId": "1WTLExw765NB9_vuS-L5neeUxJGDox_n8_uoMCvCjQ_k",
+          "url": "https://drive.google.com/open?id=1WTLExw765NB9_vuS-L5neeUxJGDox_n8_uoMCvCjQ_k"
+        },
+        {
+          "title": "Hazards",
+          "season": "2025-26",
+          "driveId": "1YiznOpzFXUodDp4R-JSvXqgMR-kc_eKh1GBsIsmCsxs",
+          "url": "https://drive.google.com/open?id=1YiznOpzFXUodDp4R-JSvXqgMR-kc_eKh1GBsIsmCsxs"
+        }
+      ],
+      "seasonReportsCoverIt": false
+    }
+  ]
+}

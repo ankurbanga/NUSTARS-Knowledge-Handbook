@@ -1,0 +1,28 @@
+kind = "slides"
+previewPath = "/nustars-demo-intro/"
+title = "NUSTARS demo introduction"
+description = "One editable introduction slide for the NUSTARS Knowledge Handbook demo, using the official wordmark and charcoal branding."
+version = "1.0.0"
+id = "artifacts/nustars-demo-intro"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/nustars-demo-intro/" ]
+localPort = 22231
+
+[services.development]
+run = "pnpm --filter @workspace/nustars-demo-intro run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/nustars-demo-intro", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/nustars-demo-intro/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22231"
+BASE_PATH = "/nustars-demo-intro/"

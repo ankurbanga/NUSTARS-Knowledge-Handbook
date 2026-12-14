@@ -1,0 +1,48 @@
+Build a read-only knowledge portal for NUSTARS (Northwestern University Space Technology and Rocketry Society), a student club with three teams: Rocketry, Space Technology (rovers/NASA challenges), and Propulsion (liquid engine). Membership turns over every year, and knowledge is lost because past work sits in a Google Drive organized by year that new students can't navigate.
+
+USERS: Undergraduates, many in their first weeks in the club. Two jobs: (1) get up to speed on what the team has done, (2) quickly find past design, specs, test results and lessons for one specific component they're working on this year.
+
+CORE PRINCIPLE: Google Drive stays the source of truth and stays organized by year. Do NOT move, rename or edit any Drive files. Build an index and metadata layer that presents the same content organized by component. Use read-only Drive scopes.
+
+DATA PIPELINE
+1. Connect to Google Drive (read-only) and crawl the shared club folder recursively. Store file id, name, path, MIME type, modified date, owner, and web link.
+2. Extract text from Docs, Slides, Sheets, PDFs and .docx. Skip CAD/binary files but still index their metadata and folder path.
+3. Split long documents into sections using their headings. Year-end technical reports cover every subsystem, so classification must happen per SECTION, not per file.
+4. Tag every file and section with: team, system, subsystem, year (from folder path first, then document content), and doc type (report, calculation, test report, checklist, slides, CAD/sim, transition doc, other). Use path/filename rules first, then an LLM to classify what's left. Store a confidence score.
+5. For each subsystem, extract key specs into structured fields (e.g. parachute model, diameter, Cd, deploy altitude), always with a citation link back to the source section. Mark them "unverified" until a human approves them.
+6. Re-sync nightly using the Drive changes API so new files show up automatically.
+
+TAXONOMY: Keep it in an editable config file (taxonomy.yaml) so future leads can add systems without code changes. Starting Rocketry taxonomy:
+- Aero-structures: fin system & thrust plate, body tubes, nose cone
+- Recovery: parachutes, shock cord & attachments, deployment charges
+- Avionics: bay structure, sled, flight computers & wiring
+- Propulsion (COTS): motor selection, motor retention, simulations
+- Payload: sensing/camera, roll control, payload structure, payload recovery
+- Telemetry & video: GPS, live video
+- Ballast
+- Safety & operations: checklists, hazard analysis, risk assessment, CONOPS
+- Team & management: Tome of Knowledge, lead transition docs, design reviews
+Propose taxonomies for Space Tech and Propulsion after scanning their folders, and show them to me before applying.
+
+PAGES (match the attached wireframes)
+1. Home: big search bar; horizontal timeline of years per team (tabs: Rocketry / Space Tech / Propulsion / All), each year card showing project name, competition, a one-line focus and system tags; cards for "Start here", "Browse by system", and the pinned Tome of Knowledge; recently added files.
+2. Systems: clickable nose-to-tail vehicle diagram plus a grid of system cards showing subsystems and which years have documents.
+3. Component page: breadcrumb; latest baseline spec table with source link; "why we chose it" summary; lessons-learned callouts (highlight failures); year-by-year comparison table; source documents list (type, title, original Drive path, year, link out); people by year; connected systems.
+4. Year page: year switcher; project summary and key vehicle stats; season timeline (design reviews, flight tests, competition); one card per system describing what it did that year; "what we'd do differently"; key documents.
+5. Search: full-text search over extracted sections, with snippets and the search term highlighted; filters for team, system, year, doc type; a matching system page shown as the top result.
+6. New member start: a 4-step onboarding path and a glossary.
+
+ADMIN (leads only): review queue for low-confidence tags and unverified specs (approve / re-tag / fix); edit year summaries and the current-year vision; pin docs.
+
+ACCESS: Google sign-in restricted to Northwestern accounts (@u.northwestern.edu / @northwestern.edu); admin role by allow-list.
+
+DESIGN: Clean and minimal, white background, Northwestern purple (#4E2A84) as the only accent, IBM Plex Sans with IBM Plex Mono for specs and numbers. Must work on a phone.
+
+MAINTAINABILITY: Students with no web experience will inherit this. Keep the stack simple, write a plain-English README (how sync works, how to edit the taxonomy, how to add an admin), and keep secrets in Replit Secrets.
+
+BUILD IN PHASES and stop for my review after each:
+Phase 1: Drive crawl + text extraction + tagging + search page + a basic browse-by-system list. Show me a report of how many files and sections got each tag and what fell into "unclassified".
+Phase 2: Component pages, year pages, home timeline, spec extraction.
+Phase 3: Onboarding page, admin review queue, nightly sync.
+
+Before writing code, reply with your proposed architecture, data model, and the Drive auth approach.

@@ -1,0 +1,94 @@
+/* Single token source. Canvas and evidence intentionally use different ink.
+   The HSL tokens retain the existing reusable UI contract; --nu-* is evidence,
+   --ns-* is the approved site palette. No component rules belong in this file. */
+:root {
+  --background: 0 0% 100%; --foreground: 260 10% 17%; --border: 260 8% 84%;
+  --card: 0 0% 100%; --card-foreground: 260 10% 17%; --card-border: 260 8% 84%;
+  --sidebar: 210 12% 97%; --sidebar-foreground: 260 10% 17%; --sidebar-border: 260 8% 84%;
+  --sidebar-primary: 267 51% 34%; --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 267 45% 94%; --sidebar-accent-foreground: 267 51% 34%; --sidebar-ring: 267 51% 34%;
+  --popover: 0 0% 100%; --popover-foreground: 260 10% 17%; --popover-border: 260 8% 84%;
+  --primary: 267 51% 34%; --primary-foreground: 0 0% 100%;
+  --secondary: 210 12% 96%; --secondary-foreground: 260 10% 17%;
+  --muted: 210 12% 96%; --muted-foreground: 260 7% 43%;
+  --accent: 267 45% 94%; --accent-foreground: 267 51% 34%;
+  --destructive: 0 62% 43%; --destructive-foreground: 0 0% 100%;
+  --input: 260 8% 84%; --ring: 267 51% 34%;
+  --chart-1: 267 51% 34%; --chart-2: 210 10% 52%; --chart-3: 275 35% 60%; --chart-4: 210 14% 78%; --chart-5: 267 25% 82%;
+  --app-font-sans: 'IBM Plex Sans', sans-serif; --app-font-mono: 'IBM Plex Mono', monospace;
+  --radius: 0.5rem; color-scheme: light;
+  --button-outline: rgba(0, 0, 0, 0.1); --badge-outline: rgba(0, 0, 0, 0.05);
+  --opaque-button-border-intensity: -8;
+  --elevate-1: rgba(0, 0, 0, 0.03); --elevate-2: rgba(0, 0, 0, 0.08);
+  --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
+  --shadow-xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
+  --shadow-sm: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0), 0px 1px 2px -1px hsl(202.8169 89.1213% 53.1373% / 0);
+  --shadow: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0), 0px 1px 2px -1px hsl(202.8169 89.1213% 53.1373% / 0);
+  --shadow-md: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0), 0px 2px 4px -1px hsl(202.8169 89.1213% 53.1373% / 0);
+  --shadow-lg: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0), 0px 4px 6px -1px hsl(202.8169 89.1213% 53.1373% / 0);
+  --shadow-xl: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0), 0px 8px 10px -1px hsl(202.8169 89.1213% 53.1373% / 0);
+  --shadow-2xl: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
+  --tracking-normal: 0em; --spacing: 0.25rem;
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Evidence semantics: retain distinct warning and measured-result colors. */
+  --nu-purple: #4E2A84; --nu-ink: #2f2b34; --nu-ink-2: #4f4a55; --nu-ink-3: #6b6670;
+  --nu-rule: #dedce1; --nu-rule-soft: #ebe9ee; --nu-wash: #f7f6f8; --nu-tint: #f3eef8; --nu-tint-2: #e8def3;
+  --nu-attention-ink: #774c00; --nu-attention-bg: #fbf4e3; --nu-attention-rule: #e4cd98;
+  --nu-success-ink: #1d6440; --nu-success-bg: #ebf5ef; --nu-success-rule: #bad8c5;
+  --topbar-h: 64px; --tabs-h: 45px;
+  --t-press: 100ms; --t-morph: 200ms; --t-enter: 300ms; --t-exit: 200ms;
+  --ease-enter: cubic-bezier(.3,.8,.6,1); --ease-exit: cubic-bezier(.7,.1,.75,.9);
+
+  /* Official-site canvas, neutral sheets, and purple interactions. */
+  --ns-ink: #1f1d21; --ns-charcoal: #2b2a2c; --ns-black: #121113;
+  --ns-warm: #ecebe6; --ns-rule: #d9d6cf;
+  --ns-text: #2a272c; --ns-muted: #67636a; --ns-purple: var(--nu-purple); --ns-purple-soft: #f0ebf6;
+  --ns-display: 'Oswald', 'IBM Plex Sans', sans-serif;
+  --ns-sheet: #efeeeb; --ns-well: #e5e3df; --ns-well-2: #dcd9d4;
+  --ns-hair: rgb(43 38 48 / .09); --ns-hair-2: rgb(43 38 48 / .14);
+  --ns-r: 12px; --ns-r-sm: 8px;
+  --ns-lift: 0 1px 0 rgb(255 255 255 / .9) inset, 0 1px 2px rgb(40 30 50 / .05), 0 8px 24px -12px rgb(40 30 50 / .14);
+  --ns-lift-hi: 0 1px 2px rgb(40 30 50 / .06), 0 16px 36px -14px rgb(60 30 100 / .22);
+  --ns-canvas: #262527; --ns-canvas-2: #2f2e31; --ns-canvas-rule: #3d3b40;
+  --ns-on: #f1efec; --ns-on-2: #c4c0c8; --ns-lilac: #c9b6e8; --ns-lilac-hi: #ddd0f2;
+}
+/* Compatibility for the existing reusable UI primitives, not a second handbook
+   skin. The approved canvas/sheet colors above do not change with this class. */
+.dark {
+  --background: 260 12% 12%; --foreground: 210 12% 94%; --border: 260 8% 29%;
+  --card: 260 12% 14%; --card-foreground: 210 12% 94%; --card-border: 260 8% 29%;
+  --sidebar: 260 12% 14%; --sidebar-foreground: 210 12% 94%; --sidebar-border: 260 8% 29%;
+  --sidebar-primary: 267 70% 72%; --sidebar-primary-foreground: 260 12% 12%;
+  --sidebar-accent: 267 28% 24%; --sidebar-accent-foreground: 267 70% 84%; --sidebar-ring: 267 70% 72%;
+  --popover: 260 12% 14%; --popover-foreground: 210 12% 94%; --popover-border: 260 8% 29%;
+  --primary: 267 70% 72%; --primary-foreground: 260 12% 12%;
+  --secondary: 260 8% 22%; --secondary-foreground: 210 12% 94%;
+  --muted: 260 8% 22%; --muted-foreground: 260 8% 69%;
+  --accent: 267 28% 24%; --accent-foreground: 267 70% 84%;
+  --destructive: 0 52% 46%; --destructive-foreground: 0 0% 100%;
+  --input: 260 8% 31%; --ring: 267 70% 72%; color-scheme: dark;
+  --button-outline: rgba(255, 255, 255, 0.1); --badge-outline: rgba(255, 255, 255, 0.05);
+  --opaque-button-border-intensity: 9;
+  --elevate-1: rgba(255, 255, 255, 0.04); --elevate-2: rgba(255, 255, 255, 0.09);
+  --chart-1: 267 70% 72%; --chart-2: 210 10% 62%; --chart-3: 275 35% 70%; --chart-4: 210 14% 58%; --chart-5: 267 25% 48%;
+}
+@media (max-width: 1000px) {
+  :root { --topbar-h: 100px; }
+}
+@media (max-width: 640px) {
+  :root { --tabs-h: 0px; }
+}

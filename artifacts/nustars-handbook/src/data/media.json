@@ -1,0 +1,35 @@
+{
+  "baseline": {
+    "approvedOn": "2026-11-02",
+    "approval": "Owner approved both records with exact captions and explicit Drive links, without embedded photos.",
+    "verifiedOn": "2026-11-02",
+    "verification": "Original Drive PDF downloaded read-only; pages 11 and 47 visually inspected against their captions.",
+    "sourceTitle": "Team 84 Project Technical Report for the 2026 IREC",
+    "driveId": "1sFk3BSk6VUaPtvWIoG2EZyEnwLzgBevZ"
+  },
+  "records": [
+    {
+      "id": "fins-manufactured-assembly",
+      "component": "fins",
+      "season": "2025-26",
+      "caption": "Manufactured Fin Assembly",
+      "page": 11,
+      "figure": "5",
+      "panelCaptions": [],
+      "url": "https://drive.google.com/file/d/1sFk3BSk6VUaPtvWIoG2EZyEnwLzgBevZ/view#page=11"
+    },
+    {
+      "id": "fins-deflection-testing",
+      "component": "fins",
+      "season": "2025-26",
+      "caption": "Fin deflection testing setup and load application configuration.",
+      "page": 47,
+      "figure": "36",
+      "panelCaptions": [
+        "(a) Fin Assembly Deflection Testing Setup",
+        "(b) Fin Assembly Deflection Testing with 151.5 lbf Applied"
+      ],
+      "url": "https://drive.google.com/file/d/1sFk3BSk6VUaPtvWIoG2EZyEnwLzgBevZ/view#page=47"
+    }
+  ]
+}

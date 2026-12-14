@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "NUSTARS Knowledge Handbook"
+description = "Read-only, source-linked component handbook and seasonal rocket map for Northwestern NUSTARS."
+version = "1.0.0"
+id = "artifacts/nustars-handbook"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24124
+
+[services.development]
+run = "pnpm --filter @workspace/nustars-handbook run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/nustars-handbook", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/nustars-handbook/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24124"
+BASE_PATH = "/"

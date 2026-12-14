@@ -1,0 +1,41 @@
+{
+  "checkedOn": "2026-11-02",
+  "locations": {
+    "flutter|Calculator2 tab": {"label": "Calculator2 (lower T method) tab · cells C27:D28 and G27:H28"}
+  },
+  "evidenceLocations": [
+    {"source":"abstract","text":"The modular fin can structure consists","label":"Unpaginated abstract · PDF page 1"},
+    {"source":"abstract","text":"the fin material was switched","label":"Unpaginated abstract · PDF page 2"},
+    {"source":"abstract","text":"Given the increased structural loads","label":"Unpaginated abstract · PDF page 1"},
+    {"source":"abstract","text":"At 568 N","label":"Unpaginated abstract · PDF page 2"},
+    {"source":"abstract","text":"The split-ring modular fin can system has been","label":"Unpaginated abstract · PDF page 2"},
+    {"source":"abstract","text":"The modularity enables","label":"Unpaginated abstract · PDF page 2"},
+    {"source":"abstract","text":"The fatigue behavior","label":"Unpaginated abstract · PDF page 2"},
+    {"source":"abstract","text":"There are several improvements","label":"Unpaginated abstract · PDF page 2"},
+    {"source":"irec26","text":"In future competition cycles","label":"Printed p. 29 · PDF page 29"},
+    {"source":"finsdr1","text":"RC > 10","label":"Slide 16 · Fin Geometry - Python Open Rocket Tool"},
+    {"source":"finsdr1","text":"TC 1-8","label":"Slide 16 · Fin Geometry - Python Open Rocket Tool"},
+    {"source":"finsdr1","text":"Height 5.5-6","label":"Slide 16 · Fin Geometry - Python Open Rocket Tool"},
+    {"source":"finsdr1","text":"Sweep 2-10","label":"Slide 16 · Fin Geometry - Python Open Rocket Tool"},
+    {"source":"finsdr1","text":"Thickness 3/16 or 1/4","label":"Slide 16 · Fin Geometry - Python Open Rocket Tool"},
+    {"source":"finsdr1","text":"Flutter (Vf","label":"Slide 16 · Fin Geometry - Python Open Rocket Tool"},
+    {"source":"finsdr1","text":"Finalize Fin Geometry and Material","label":"Slide 17 · Next Steps & Questions"},
+    {"source":"finsdr1","text":"No active control component","label":"Slide 3 · Background Research - Last Year’s Design"},
+    {"source":"finsdr1","text":"How much misalignment","label":"Slide 17 · Next Steps & Questions"},
+    {"source":"recdr1","text":"Single Separation Dual Deploy","label":"Slide 4 · Recovery System: SSDD"},
+    {"source":"recdr1","text":"Previously, DSDD took up too much space.","label":"Slide 3 · Background Research"},
+    {"source":"recdr1","text":"Tender descenders and cable cutters execute","label":"Slide 10 · Requirements"},
+    {"source":"ft1_2425","text":"Main: primary 5.0 g","label":"Event timeline · Main primary charge T+0:58.80; main backup charge T+0:59.10"},
+    {"source":"ft1_2425","text":"Fin Can: Assembly","label":"Fin Can section · Page not recorded"},
+    {"source":"ft1_2425","text":"Problem: Primary charges","label":"Recovery section · Page not recorded"},
+    {"source":"fincan","text":"Based on last year’s fin clamps","label":"Project Description section · Page not recorded"},
+    {"source":"fincan","text":"Last year → tolerance on slots","label":"Background research · Fin slots · Page not recorded"},
+    {"source":"tome","text":"23-24 FT4 failed","label":"Recovery Systems section · Page not recorded"},
+    {"source":"tome","text":"In a dual-side dual-deploy","label":"Recovery Systems section · Page not recorded"}
+  ],
+  "verifiedPrintedPages": {
+    "sl24cdr": {"2":11,"9":18,"10":19,"11":20,"16":25,"17":26,"22":31,"28":37,"29":38,"30":39,"35":44,"36":45},
+    "sl25cdr": {"15":27,"17":29,"19":31,"20":32,"35":47,"37":49,"41":53,"42":54,"43":55,"236":248,"239":251},
+    "irec26": {"7":7,"8":8,"11":11,"16":16,"17":17,"29":29,"30":30,"32":32,"34":34,"35":35,"36":36,"47":47}
+  }
+}

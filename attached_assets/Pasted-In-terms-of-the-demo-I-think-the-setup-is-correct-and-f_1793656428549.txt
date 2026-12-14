@@ -1,0 +1,23 @@
+In terms of the demo, I think the setup is correct and fins is a good system to demo on. In terms of what they'd want to see:
+- base specs (typically this is choices like material and shape rather than exact numbers, since those are very specific to the year's rocket)
+- a catalog of tests and analysis from previous years (exs off the top of my head: static normal force analysis, fin flutter analysis, thrust plate FEA, static load test) 
+- any pictures or videos of the design, manufacturing, or testing process to help with visualization
+
+For wireframes:
+
+    Does the overall layout make sense? Is anything confusing or hard to find?
+        Makes sense overall - I expect most members to spend ~80% of their time in the components section, but the rocket and seasons tabs are fun and useful for a very general overview. 
+    Is organizing by component, then by year, the right structure, or would members think about it differently?
+        Absolutely, the current layout is my ideal structure. 
+    What do you feel comfortable with AI retrieval vs. summarizing (individual documents vs over multiple documents)?
+        I think the sources should be readily available (as you guys have already done), but I am fine with AI summarizing. My biggest concern with the current wireframe is that the AI seems to be summarizing at too high of a level. A lot of this info seems like it should be ~1 paragraph at an absolute minimum, but the AI seems to be gravitating towards ~1 sentence. 
+    Examples we were thinking of: hovering over a document for a short preview (single document), or summarizing what changed from one year to the next (drawing connections across multiple documents)
+        Both of these seem reasonable to me - summarizing what changed from one year to the next seems more useful at first glance.
+    When navigating to a component, we understand that the focus should be on finding documentation and filtering to surface relevant content. How important are the ‘Values’ table showing change over year, and the qualitative ‘Why it changed’ section?
+        This is tricky - I like the readability of the values table, but I don't think it contains enough detail as is - as I mentioned above, I think focusing on broader concepts (what tests were run, qualitative design choices) is more important than raw numbers here. The why it changed section is definitely quite useful as is.
+    Is the naming and labeling consistent with how the team talks about things?
+        At first glance yes, but I'll take a closer look once more information is in.
+    How should we think about maintenance and upkeep over years in a way that is sustainable for you?
+        In terms of maintenance, I'm primarily just concerned with the ability to host easily and update content. A good reference point in sustainability is to keep in mind that most of our board changes every year, so any tool will need to be learned by someone new often. 
+    Is there anything you’d add, remove, or reprioritize on these screens?
+        One of my biggest remaining questions is making sure the AI can capture all of the info and put in content with enough detail, but I expect to have a more complete answer of that when the indexing is complete. I will say I think the open question section isn't super useful as is, since it's mostly just highlighting voids in documentation that will never get patched and not helping the user. Also, for the final version, it would be great if we can have the style match that of [nustars.org](https://urldefense.com/v3/__http://nustars.org__;!!Dq0X2DkFhyF93HkjWTBQKhk!X8Y5l2IxabBflylfyrHjfObVKLg8xjmxs--lao4aiNWEv-YpRu5yfA1_oyTHGMrNPyKdOgcz4IxjTgIq_oMkfp9691WpR-zzOxeeRdw$) (we will ideally link to the wiki via this main website which we make on Squarespace, FYI)

@@ -1,0 +1,46 @@
+CONTEXT
+This Replit project is a knowledge portal for NUSTARS, Northwestern's student rocketry club. It is built on the club's Google Drive, which is already connected and indexed. Users are undergraduates who need to (1) get up to speed on what the team has done each year and (2) quickly find past design, specs, tests and lessons for a specific rocket component.
+
+I'm working on my own branch to explore alternative DESIGNS for comparison with the current version. 
+
+SCOPE — IMPORTANT
+- Do not change the Drive connection, data ingestion, database schema, or any existing API. Read from the data layer that already exists.
+- Do not modify or delete the current UI. Add the new designs alongside it so the current version still works exactly as before.
+- Before writing code, inspect the codebase and reply with: the stack, the data model (what fields exist for files, years, systems/components, specs), and what data is missing that a design would need. If a design needs data that doesn't exist, use clearly labeled placeholder data and don't invent facts.
+
+DESIGN GOAL
+Minimal at the top, deep on demand. Someone should look at any overview page and understand it within 5 seconds, then reach the detail they want within 2 clicks.
+
+Three levels, with strict rules:
+1. OVERVIEW pages (home, all systems, all years)
+   - Answer one question per page (e.g., "What has the team built each year?" / "What are the parts of the rocket?")
+   - Each item shows at most: a name, ONE short line or ONE number/status. No paragraphs, no tables, no tag clouds.
+   - Lots of whitespace, at most one accent color, no more than ~7 items visible before scrolling.
+   - Every item is clickable.
+2. SUMMARY pages (one component, or one year)
+   - Show first: the latest key specs (4–6 numbers), a one-sentence description, and the top 1–3 lessons learned as single sentences.
+   - Everything else sits behind clear expanders or tabs.
+3. DETAIL (expanded sections or sub-pages)
+   - Year-by-year comparison, full spec tables, test results, source documents with links to the Drive, and people who worked on it.
+
+Global rules: one primary action per screen; breadcrumbs on everything below the overview pages; search reachable from every page; numbers in a monospace font; works on a phone; plain language over jargon on overview pages.
+
+BUILD THREE DESIGN DIRECTIONS
+Use the same data and the same page structure (Home → System or Year → Detail) in each, so they're comparable:
+
+A. "Timeline-first": home is a single horizontal line of years with the project name under each, plus one search bar. Systems are reached from the nav or a year.
+
+B. "Rocket-first": home is a simple nose-to-tail rocket diagram whose sections are the navigation, plus a search bar. Years are a secondary view.
+
+C. "Index-first": home is a clean typographic list (like a well-designed table of contents): systems in one column, years in another, search on top. No graphics.
+
+Put them at /lab/a, /lab/b and /lab/c, plus a /lab index page that links to all three with a one-line description of each, so I can click through and compare quickly. Share components where it makes sense, but each direction should feel distinct.
+
+VISUAL STYLE (all three)
+White background, near-black text, Northwestern purple (#4E2A84) as the only accent, one sans-serif font plus a monospace font for numbers. No gradients, shadows-heavy cards, icons-for-decoration, or emoji.
+
+EXAMPLE CONTENT FOR THE COMPONENT SUMMARY PAGE (use real data where it exists)
+Recovery / Parachutes, 2025–26: drogue Rocketman 24 in (Cd 1.6) at apogee; main FruityChutes Iris 96 in (Cd 2.2) at 1,000 ft AGL; design shock loads 300 / 199 lbf. Lesson: payload parachute was not fully constrained on Flight Test 2 and tangled with the drogue shock cord.
+
+DELIVERABLE
+Build the /lab index and Direction A first and stop so I can review it before you do B and C. After all three, give me a short comparison: what each direction does well, where it gets cluttered, and which pages fail the 5-second test.
